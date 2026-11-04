@@ -1,0 +1,53 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "2026-11-04T11:20:24Z",
+    "creators": [
+      "Organization: NXP"
+    ],
+    "licenseListVersion": "3.28"
+  },
+  "name": "lvgl-v26.12.00",
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://nxp.com/spdx/f4360474-acd7-4df6-9714-b374b831c81b",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-package-f4360474-acd7-4df6-9714-b374b831c81b",
+      "name": "lvgl",
+      "versionInfo": "v26.12.00",
+      "licenseConcluded": "(MIT)",
+      "licenseDeclared": "(MIT)",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: NXP",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-66e4fc66-202f-49ec-a455-f6365309008c",
+      "name": "lvgl/lvgl",
+      "versionInfo": "v9.6.0",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "homepage": "https://github.com/lvgl/lvgl",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: unknown",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-package-f4360474-acd7-4df6-9714-b374b831c81b"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-f4360474-acd7-4df6-9714-b374b831c81b",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-66e4fc66-202f-49ec-a455-f6365309008c"
+    }
+  ]
+}
