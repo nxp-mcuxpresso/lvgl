@@ -94,6 +94,10 @@ void lv_draw_vg_lite_deinit(void)
 
 static bool check_image_is_supported(const lv_draw_image_dsc_t * dsc)
 {
+    if(dsc->tile && !vg_lite_query_feature(gcFEATURE_BIT_VG_IM_REPEAT_REFLECT)) {
+        return false;
+    }
+
     return lv_vg_lite_is_src_cf_supported(dsc->header.cf);
 }
 
